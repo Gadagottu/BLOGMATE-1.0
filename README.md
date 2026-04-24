@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # <a href="https://kalyanm45.github.io/BlogMate-AI-Blog-Generator/">BlogMate — Autonomous AI Article Generator</a>
 
 <p align="center"> <img src="https://img.shields.io/github/license/KalyanM45/BlogMate-AI-Blog-Generator?style=ROUND" alt="License" /> <img src="https://img.shields.io/github/stars/KalyanM45/BlogMate-AI-Blog-Generator?style=ROUND" alt="Stars" /> <img src="https://img.shields.io/github/forks/KalyanM45/BlogMate-AI-Blog-Generator?style=ROUND" alt="Forks" /> <img src="https://img.shields.io/github/issues/KalyanM45/BlogMate-AI-Blog-Generator?style=ROUND"alt="Issues" />
@@ -117,3 +118,7 @@ This project is licensed under the [MIT License](https://opensource.org/licenses
 ## Acknowledgements
 
 We'd like to extend our gratitude to all individuals and organizations who have played a role in the development and success of this project. Your support, whether through contributions, inspiration, or encouragement, has been invaluable. Thank you for being a part of our journey.
+=======
+# BLOGMATE-1.0
+AI- BLOG-GENERATOR-1.0
+>>>>>>> f31efe4c54abc370964c6949a106a82ed5cf5d1a
