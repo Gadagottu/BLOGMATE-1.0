@@ -1,0 +1,16 @@
+[
+  {
+    "id": "blogs/cv/opencv-tutorial.md",
+    "category": "cv",
+    "topic": "opencv",
+    "subtopics": "",
+    "title": "OpenCV Guide",
+    "description": "Learn OpenCV with this comprehensive guide, covering image processing, object detection, and video processing.",
+    "date": "2026-04-24",
+    "tags": [
+      "cv"
+    ],
+    "readTime": "4 min",
+    "file": "blogs/cv/opencv-tutorial.md"
+  }
+]

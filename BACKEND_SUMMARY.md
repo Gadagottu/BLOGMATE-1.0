@@ -2,7 +2,7 @@
 
 ## ✅ What You Got
 
-A **production-ready FastAPI backend** that wraps your existing BlogBoard system without modifying any internal logic.
+A **production-ready FastAPI backend** that wraps your existing BlogMate system without modifying any internal logic.
 
 ---
 
@@ -154,7 +154,7 @@ curl "http://localhost:8000/blog/ml/neural-networks-explained"
          │ Calls graph.invoke()
          ↓
 ┌─────────────────┐
-│ Existing System │  ← blogboard/
+│ Existing System │  ← blogmate/
 │  - run.py       │
 │  - LangGraph    │
 │  - Agents       │
@@ -162,7 +162,7 @@ curl "http://localhost:8000/blog/ml/neural-networks-explained"
          │
          ↓
 ┌─────────────────┐
-│    Storage      │  ← blogboard/web/blogs/
+│    Storage      │  ← BlogMate/web/blogs/
 │  (Local/R2)     │
 └─────────────────┘
 ```
@@ -291,7 +291,7 @@ uvicorn backend.main:app --port 8001
 
 ```bash
 # Run from project root
-cd /path/to/BlogBoard-AI-Blog-Generator
+cd /path/to/BlogMate-AI-Blog-Generator
 python -m uvicorn backend.main:app --reload
 ```
 
@@ -299,7 +299,7 @@ python -m uvicorn backend.main:app --reload
 
 ```bash
 # Generate a test blog
-python blogboard/run.py --domain ml --topic "Test"
+python blogmate/run.py --domain ml --topic "Test"
 ```
 
 ---

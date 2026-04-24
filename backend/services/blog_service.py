@@ -18,7 +18,7 @@ class BlogService:
     """Service for reading and managing blog articles"""
     
     def __init__(self):
-        self.web_dir = Path(__file__).parent.parent.parent / "blogboard" / "web"
+        self.web_dir = Path(__file__).parent.parent.parent / "blogmate" / "web"
         self.blogs_dir = self.web_dir / "blogs"
         
         # Ensure directories exist

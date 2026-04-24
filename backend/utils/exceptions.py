@@ -1,28 +1,28 @@
 """
-Custom exceptions for the BlogBoard API
+Custom exceptions for the BlogMate API
 """
 
 
-class BlogBoardException(Exception):
-    """Base exception for BlogBoard API"""
+class BlogMateException(Exception):
+    """Base exception for BlogMate API"""
     pass
 
 
-class BlogNotFoundException(BlogBoardException):
+class BlogNotFoundException(BlogMateException):
     """Raised when a blog or domain is not found"""
     pass
 
 
-class ArticleNotFoundException(BlogBoardException):
+class ArticleNotFoundException(BlogMateException):
     """Raised when a specific article is not found"""
     pass
 
 
-class GenerationFailedException(BlogBoardException):
+class GenerationFailedException(BlogMateException):
     """Raised when blog generation fails"""
     pass
 
 
-class InvalidDomainException(BlogBoardException):
+class InvalidDomainException(BlogMateException):
     """Raised when an invalid domain is provided"""
     pass

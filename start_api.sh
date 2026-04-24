@@ -1,8 +1,8 @@
 #!/bin/bash
 
-# Start the BlogBoard FastAPI server
+# Start the BlogMate FastAPI server
 
-echo "Starting BlogBoard API..."
+echo "Starting BlogMate API..."
 echo "API will be available at: http://localhost:8000"
 echo "Swagger UI: http://localhost:8000/docs"
 echo "ReDoc: http://localhost:8000/redoc"

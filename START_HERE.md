@@ -1,4 +1,12 @@
-# 🚀 BlogBoard - Complete Startup Guide
+# 🚀 BlogMate - Quick Start Guide
+
+## 📚 Documentation
+
+- **[BACKEND_GUIDE.md](BACKEND_GUIDE.md)** - Complete backend documentation (FastAPI + LangGraph)
+- **[FRONTEND_GUIDE.md](FRONTEND_GUIDE.md)** - Frontend documentation (HTML/CSS/JS)
+- **[AGENTS_GUIDE.md](AGENTS_GUIDE.md)** - How the AI agents work (Tutorial/News/Validator)
+
+---
 
 ## Quick Start (2 Steps)
 
@@ -152,7 +160,7 @@ curl http://localhost:8000/health
 
 **Solution:** Generate a test blog
 ```bash
-python blogboard/run.py --domain ml --topic "Test Article"
+python blogmate/run.py --domain ml --topic "Test Article"
 ```
 
 Or use the Generate section in the frontend!
@@ -296,7 +304,7 @@ curl http://localhost:8000/stats
 
 ## 🚀 You're All Set!
 
-Your beautiful BlogBoard platform is ready to use!
+Your beautiful BlogMate platform is ready to use!
 
 **Enjoy creating and reading AI-generated blog posts! 🎉**
 

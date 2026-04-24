@@ -1,9 +1,9 @@
 #!/bin/bash
 
-# Start the BlogBoard Frontend (Linux/Mac)
+# Start the BlogMate Frontend (Linux/Mac)
 
 echo "========================================"
-echo "BlogBoard Frontend"
+echo "BlogMate Frontend"
 echo "========================================"
 echo ""
 echo "Starting frontend server..."

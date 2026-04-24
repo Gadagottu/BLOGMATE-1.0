@@ -1,0 +1,74 @@
+[
+  {
+    "id": "blogs/ml/explainable-ai-tutorial.md",
+    "category": "ml",
+    "topic": "Explainable AI",
+    "subtopics": "Model Interpretability, Feature Attribution, Model Explainability Techniques, Bias Detection",
+    "title": "Explainable AI",
+    "description": "Learn about Explainable AI, Model Interpretability, Feature Attribution & Bias Detection",
+    "date": "2026-04-24",
+    "tags": [
+      "ml"
+    ],
+    "readTime": "3 min",
+    "file": "blogs/ml/explainable-ai-tutorial.md"
+  },
+  {
+    "id": "blogs/ml/neural-networks-explained.md",
+    "category": "ml",
+    "topic": "Neural Networks Explained",
+    "subtopics": "backpropagation, activation functions",
+    "title": "Neural Networks",
+    "description": "Learn the fundamentals of neural networks, including backpropagation and activation functions.",
+    "date": "2026-04-24",
+    "tags": [
+      "ml"
+    ],
+    "readTime": "3 min",
+    "file": "blogs/ml/neural-networks-explained.md"
+  },
+  {
+    "id": "blogs/ml/n8n-workflow-automation.md",
+    "category": "ml",
+    "topic": "n8n",
+    "subtopics": "",
+    "title": "n8n Tutorial",
+    "description": "Learn n8n workflow automation for machine learning and more",
+    "date": "2026-04-24",
+    "tags": [
+      "ml"
+    ],
+    "readTime": "3 min",
+    "file": "blogs/ml/n8n-workflow-automation.md"
+  },
+  {
+    "id": "blogs/ml/advanced-machine-learning-techniques.md",
+    "category": "ml",
+    "topic": "Advanced Machine Learning Techniques",
+    "subtopics": "",
+    "title": "Advanced ML Techniques",
+    "description": "Discover the latest machine learning techniques and methodologies to drive innovation and progress",
+    "date": "2026-04-24",
+    "tags": [
+      "ml"
+    ],
+    "readTime": "4 min",
+    "file": "blogs/ml/advanced-machine-learning-techniques.md"
+  },
+  {
+    "id": "blogs/ml/machine-learning-explained.md",
+    "category": "ml",
+    "title": "Machine Learning Explained",
+    "description": "Discover the basics of machine learning and its applications, learn how to get started",
+    "date": "2026-03-02",
+    "tags": [
+      "machine-learning",
+      "artificial-intelligence",
+      "deep-learning",
+      "natural-language-processing",
+      "data-science"
+    ],
+    "readTime": "6 min",
+    "file": "blogs/ml/machine-learning-explained.md"
+  }
+]

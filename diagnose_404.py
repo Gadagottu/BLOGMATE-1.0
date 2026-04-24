@@ -7,14 +7,14 @@ from pathlib import Path
 import json
 
 print("=" * 60)
-print("BlogBoard 404 Diagnostic Tool")
+print("Blogmate 404 Diagnostic Tool")
 print("=" * 60)
 
 # Check 1: Project structure
 print("\n1. Checking project structure...")
 project_root = Path(__file__).parent
 backend_dir = project_root / "backend"
-web_dir = project_root / "blogboard" / "web"
+web_dir = project_root / "blogmate" / "web"
 blogs_dir = web_dir / "blogs"
 
 if backend_dir.exists():
@@ -23,14 +23,14 @@ else:
     print("   ❌ backend/ directory NOT found")
 
 if web_dir.exists():
-    print("   ✅ blogboard/web/ directory exists")
+    print("   ✅ blogmate/web/ directory exists")
 else:
-    print("   ❌ blogboard/web/ directory NOT found")
+    print("   ❌ blogmate/web/ directory NOT found")
 
 if blogs_dir.exists():
-    print("   ✅ blogboard/web/blogs/ directory exists")
+    print("   ✅ blogmate/web/blogs/ directory exists")
 else:
-    print("   ❌ blogboard/web/blogs/ directory NOT found")
+    print("   ❌ blogmate/web/blogs/ directory NOT found")
 
 # Check 2: Blog files
 print("\n2. Checking for blog files...")
@@ -118,7 +118,7 @@ print("=" * 60)
 if total_blogs == 0:
     print("\n⚠️  No blogs found!")
     print("   Generate a test blog:")
-    print("   python blogboard/run.py --domain ml --topic \"Test Article\"")
+    print("   python blogmate/run.py --domain ml --topic \"Test Article\"")
 
 print("\n📚 If you're getting 404 errors:")
 print("   1. Make sure API is running: start_api.bat")

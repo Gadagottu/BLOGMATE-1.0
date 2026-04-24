@@ -1,5 +1,5 @@
 """
-Simple test script for the BlogBoard API
+Simple test script for the BlogMate API
 
 Run this after starting the server to test all endpoints.
 """
@@ -148,7 +148,7 @@ def test_generate_blog_real():
 def main():
     """Run all tests"""
     print("=" * 60)
-    print("BlogBoard API Test Suite")
+    print("BlogMate API Test Suite")
     print("=" * 60)
     print(f"Testing API at: {BASE_URL}")
     print("Make sure the server is running!")

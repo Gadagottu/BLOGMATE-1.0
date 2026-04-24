@@ -1,8 +1,8 @@
 @echo off
 
-REM Start the BlogBoard FastAPI server (Windows)
+REM Start the BlogMate FastAPI server (Windows)
 
-echo Starting BlogBoard API...
+echo Starting BlogMate API...
 echo API will be available at: http://localhost:8000
 echo Swagger UI: http://localhost:8000/docs
 echo ReDoc: http://localhost:8000/redoc

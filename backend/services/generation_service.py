@@ -26,7 +26,7 @@ class GenerationService:
     
     def __init__(self):
         self.project_root = PROJECT_ROOT
-        self.blogboard_path = self.project_root / "blogboard"
+        self.blogmate_path = self.project_root / "blogmate"
         
     async def generate_blog(
         self,
@@ -54,9 +54,9 @@ class GenerationService:
         
         try:
             # Import the existing graph and run logic
-            from blogboard.graph.graph import graph
-            from blogboard.services.local_storage import LocalStorageService
-            from blogboard.config.settings import app_settings
+            from blogmate.graph.graph import graph
+            from blogmate.services.local_storage import LocalStorageService
+            from blogmate.config.settings import app_settings
             
             # Build initial state (same as run.py)
             date_str = self._get_today_ist()

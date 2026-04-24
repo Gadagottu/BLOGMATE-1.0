@@ -1,5 +1,5 @@
 """
-FastAPI Backend for BlogBoard AI Blog Generator
+FastAPI Backend for BlogMate AI Blog Generator
 
 This API wraps the existing LangGraph-based blog generation system
 without modifying any internal agent logic.
@@ -29,7 +29,7 @@ logger = logging.getLogger(__name__)
 
 # Initialize FastAPI app
 app = FastAPI(
-    title="BlogBoard API",
+    title="BlogMate API",
     description="AI-powered blog generation and management API",
     version="1.0.0",
     docs_url="/docs",
@@ -100,7 +100,7 @@ async def root():
     """Health check endpoint"""
     return {
         "status": "healthy",
-        "service": "BlogBoard API",
+        "service": "BlogMate API",
         "version": "1.0.0"
     }
 
@@ -355,14 +355,14 @@ async def general_exception_handler(request, exc):
 @app.on_event("startup")
 async def startup_event():
     """Execute on application startup"""
-    logger.info("BlogBoard API starting up...")
+    logger.info("BlogMate API starting up...")
     logger.info("All services initialized successfully")
 
 
 @app.on_event("shutdown")
 async def shutdown_event():
     """Execute on application shutdown"""
-    logger.info("BlogBoard API shutting down...")
+    logger.info("BlogMate API shutting down...")
 
 
 if __name__ == "__main__":

@@ -1,7 +1,7 @@
 """Utils package"""
 
 from backend.utils.exceptions import (
-    BlogBoardException,
+    BlogMateException,
     BlogNotFoundException,
     ArticleNotFoundException,
     GenerationFailedException,
@@ -9,7 +9,7 @@ from backend.utils.exceptions import (
 )
 
 __all__ = [
-    "BlogBoardException",
+    "BlogMateException",
     "BlogNotFoundException",
     "ArticleNotFoundException",
     "GenerationFailedException",
